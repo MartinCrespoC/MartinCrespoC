@@ -91,7 +91,7 @@
     </g>
     <circle cx="813.5" cy="45.5" r="2.6" stroke="#7C4DFF" stroke-width="1.6" fill="none"/><path d="M 808.5 54 C 808.5 49 818.5 49 818.5 54" stroke="#7C4DFF" stroke-width="1.6" fill="none"/><circle cx="821.5" cy="46.5" r="2.1" stroke="#7C4DFF" stroke-width="1.6" fill="none"/><path d="M 825.5 54 C 825.5 50.5 820 50.2 818.8 51.4" stroke="#7C4DFF" stroke-width="1.6" fill="none"/>
     <text x="964" y="52" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="1.6" fill="#5A6B8C">FOLLOWERS</text>
-    <text x="811" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="34" fill="#FFFFFF" filter="url(#num-glow)">2</text>
+    <text x="811" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="34" fill="#FFFFFF" filter="url(#num-glow)">1</text>
     <circle cx="962" cy="112" r="2.4" fill="#7C4DFF">
       <animate attributeName="opacity" values="1;0.2;1" dur="2.60s" repeatCount="indefinite"/>
     </circle>
